@@ -20,6 +20,8 @@ Deze lijst bundelt de nog openstaande punten uit de drie gevonden projectchats. 
 
 **Stand 23 november 2026 (opschoonronde W):** regel 1 en 2 vallen onder M2 en de cookiebannerchat; regel 3 is O1 (Astro 6, doorgevoerd); regel 4 is opgelost (de volledige `npm test` slaagt); regel 5 en 6 vallen onder S5 en S6; regel 7 en 8 zijn behandeld in I4; regel 9 is afgerond (`/privacyverklaring/` staat in de live sitemap). De codetabel hieronder is leidend.
 
+**4 december 2026:** de Search Console-validatie van "Niet gevonden (404)" (19 URL's) is opnieuw gestart (status: in behandeling, 0 mislukt); controleer het resultaat over circa twee weken. De 40 "401"-URL's en 4 serverfouten zijn nog niet onderzocht.
+
 ### Gecombineerde lijst met codes (stand 19 november 2026, avond)
 
 Dit is de samenvoeging van bovenstaande tabel met `WORKLIST_AANVULLING.md` (A01–A09). Codes: I inhoud, B begrippen, S Search Console en SEO, M meting en kwaliteit, O onderhoud, P projectafspraken, A administratie. Details van B1 en I2 staan in [BEGRIPPENLIJST_REVIEW.md](BEGRIPPENLIJST_REVIEW.md) en [OEFENMATERIALEN_INVENTARIS.md](OEFENMATERIALEN_INVENTARIS.md).
