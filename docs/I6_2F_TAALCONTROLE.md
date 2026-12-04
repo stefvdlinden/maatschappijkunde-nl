@@ -88,6 +88,8 @@ Letterlijke bron links, voorstel rechts. De inhoud blijft gelijk; vakbegrippen b
 - **I6d (aanhouden):** dubbele inhoud amv-kerndoel3 en massamedia.
 - **I6e (akkoord):** slug is `criminaliteitenrechtsstaat-kerndoel3`; de oude URL geeft een 301.
 
+- **I6b ronde 2 (4 december 2026, lokaal):** `amv-kerndoel3` en `politiekenbeleid-kerndoel1-2` herschreven op basis van [I6B_RONDE2_VOORSTEL.md](I6B_RONDE2_VOORSTEL.md): 58 van 70 voorstellen doorgevoerd (12 bewust overgeslagen omdat ze een onzekere lezing van de bron vragen; zie dat document), plus de zin "Klik op de onderstaande link" op vier andere pagina's. Een reviewer-agent vond elf betekenisverschuivingen; die zijn teruggedraaid of aangepast (o.a. "Volgens deze theorie … manipulatie", "Zo hebben zij altijd een meerderheid", "hun plannen", "keurt de Kamer af"). De 37 controlepunten (CE1 t/m CE37) wachten op de eigenaar.
+
 ## Voorstel voor vervolg (op akkoord van de eigenaar)
 
 1. **Eerst de inhoudelijke fouten** uit de tabel hierboven corrigeren (kleine, eenduidige ingrepen).
