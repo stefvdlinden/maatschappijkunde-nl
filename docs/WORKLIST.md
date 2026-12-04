@@ -20,7 +20,7 @@ Deze lijst bundelt de nog openstaande punten uit de drie gevonden projectchats. 
 
 **Stand 23 november 2026 (opschoonronde W):** regel 1 en 2 vallen onder M2 en de cookiebannerchat; regel 3 is O1 (Astro 6, doorgevoerd); regel 4 is opgelost (de volledige `npm test` slaagt); regel 5 en 6 vallen onder S5 en S6; regel 7 en 8 zijn behandeld in I4; regel 9 is afgerond (`/privacyverklaring/` staat in de live sitemap). De codetabel hieronder is leidend.
 
-**4 december 2026:** de Search Console-validatie van "Niet gevonden (404)" (19 URL's) is opnieuw gestart (status: in behandeling, 0 mislukt); controleer het resultaat over circa twee weken. **401-meldingen onderzocht (4 december):** alle 40 voorbeelden staan op `dev.maatschappijkunde.nl`, laatst gecrawld tussen 4 en 16 juni 2026; het aantal daalt vanzelf (60 in september, 40 nu). De dev-host geeft nu 301 naar de hoofdsite; geen actie nodig, validatie loopt. De 4 serverfouten zijn nog niet onderzocht.
+**4 december 2026:** de Search Console-validatie van "Niet gevonden (404)" (19 URL's) is opnieuw gestart (status: in behandeling, 0 mislukt); controleer het resultaat over circa twee weken. **401-meldingen onderzocht (4 december):** alle 40 voorbeelden staan op `dev.maatschappijkunde.nl`, laatst gecrawld tussen 4 en 16 juni 2026; het aantal daalt vanzelf (60 in september, 40 nu). De dev-host geeft nu 301 naar de hoofdsite; geen actie nodig, validatie loopt. **5xx-meldingen onderzocht (4 december):** de 4 voorbeelden staan ook op `dev.maatschappijkunde.nl` (laatst gecrawld 19 en 21 juni 2026; aantal constant 4). De dev-host geeft nu een 301 naar de hoofdsite, geen actie nodig, validatie loopt.
 
 ### Gecombineerde lijst met codes (stand 19 november 2026, avond)
 
