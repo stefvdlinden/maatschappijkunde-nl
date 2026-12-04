@@ -7,7 +7,7 @@ Maatschappijkunde.nl wordt omgezet van WordPress naar een snelle, statische webs
 Primaire doelgroep: leerlingen.
 
 ## Positionering
-De website blijft voorlopig zelfstandig. Geen commerciële funnel naar Methode M of NEO.
+De website blijft voorlopig zelfstandig. De footer bevat één bewuste verwijzing naar Methode M (Uitgeverij NEO), besloten door de eigenaar op 23 november 2026. Verder geen commerciële funnel naar Methode M of NEO.
 
 ## Eigenaarschap
 De site was oorspronkelijk van Wessel Peeters en is nu omgezet/beheerd door Stef van der Linden.
