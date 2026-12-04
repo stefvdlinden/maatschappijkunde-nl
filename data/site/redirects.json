@@ -1612,5 +1612,11 @@
     "status": "301",
     "source": "/examenstof/criminaliteitenrechtsstat-kerndoel3/",
     "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/"
+  },
+  {
+    "line": "extra:begrip",
+    "status": "301",
+    "source": "/begrippen/framing/",
+    "target": "https://schoolwoorden.nl/begrip/framing"
   }
 ]
