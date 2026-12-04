@@ -31,7 +31,9 @@ Niet beoordeeld: `/begrippen/` (lijstpagina, 55 lange zinnen), de duplicaten zon
 8. **Begrippen zonder korte uitleg**: frame, anomie, witteboordencriminaliteit, steekproef, bureaucratisch, pluriformiteit. Per begrip kiezen: uitleggen of weglaten als het geen examenstof is.
 9. **Dubbele inhoud:** `amv-kerndoel3` bevat grotendeels dezelfde tekst als massamedia-kerndoel1, -2 en -4. Verbeteringen één keer doorvoeren of nagaan of de pagina's naast elkaar moeten bestaan.
 
-## Mogelijke inhoudelijke fouten in de bron (eerst controleren)
+## Mogelijke inhoudelijke fouten in de bron
+
+**Doorgevoerd 23 november 2026 (lokaal), op akkoord van de eigenaar:** de vier tekstfouten zijn hersteld op de examenstofpagina en op de duplicaatpagina `/ml2-k-6-3-sociaaleconomische-positie-allochtonen/`; daarbij is ook "ook een wensen komen" op politiekenbeleid-kerndoel3 verbeterd naar "ook met wensen komen". De gekozen lezing ("politieke partijen", "gedragen", "een minder hoog", "helpen") is een gok op de bedoeling en moet door de eigenaar worden nagelezen. De slug met "rechtsstat" is niet gewijzigd (vraagt een redirect).
 
 | Pagina | Tekst | Verdacht |
 |---|---|---|
