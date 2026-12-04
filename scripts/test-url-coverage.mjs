@@ -43,7 +43,7 @@ const urlInventory = readCsv('../data/generated/url-inventory.csv');
 const pageUrls = new Set(pages.map((page) => page.url));
 const redirectSources = new Set(redirects.map((redirect) => redirect.source));
 const gonePaths = new Set(readJson('../data/site/gone.json').paths);
-const removedStaticPages = new Set(['/planning/', '/planning/leerjaar3/', '/planning/leerjaar4/', '/kerndoelen/', '/contact-support/', '/examenstof-2/', '/category/featured/', '/leerjaar-3-versneld/']);
+const removedStaticPages = new Set(['/planning/', '/planning/leerjaar3/', '/planning/leerjaar4/', '/kerndoelen/', '/contact-support/', '/examenstof-2/', '/category/featured/', '/leerjaar-3-versneld/', '/examenstof/criminaliteitenrechtsstat-kerndoel3/']);
 
 for (const row of urlInventory) {
   const url = row.url;

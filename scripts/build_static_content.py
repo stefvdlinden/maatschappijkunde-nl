@@ -42,7 +42,7 @@ INTERNAL_URL_REWRITES = {
     "/amv-kerndoel3/": "/examenstof/amv-kerndoel3/",
     "/ciminaliteitenrechtsstaat-kerndoel1/": "/examenstof/criminaliteitenrechtsstaat-kerndoel1/",
     "/ciminaliteitenrechtsstaat-kerndoel2/": "/examenstof/criminaliteitenrechtsstaat-kerndoel2/",
-    "/ciminaliteitenrechtsstaat-kerndoel3/": "/examenstof/criminaliteitenrechtsstat-kerndoel3/",
+    "/ciminaliteitenrechtsstaat-kerndoel3/": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/",
     "/criminaliteitenrechtsstaat-kerndoel4/": "/examenstof/criminaliteitenrechtsstaat-kerndoel4/",
     "/criminaliteitenrechtsstaat-kerndoel5/": "/examenstof/criminaliteitenrechtsstaat-kerndoel5/"
 }

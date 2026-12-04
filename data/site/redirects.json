@@ -1551,7 +1551,7 @@
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/ciminaliteitenrechtsstaat-kerndoel3/",
-    "target": "/examenstof/criminaliteitenrechtsstat-kerndoel3/"
+    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/"
   },
   {
     "line": "extra:legacy-link",
@@ -1606,5 +1606,11 @@
     "status": "301",
     "source": "/leerjaar-3-versneld/",
     "target": "/examenstof/"
+  },
+  {
+    "line": "extra:slug-fix",
+    "status": "301",
+    "source": "/examenstof/criminaliteitenrechtsstat-kerndoel3/",
+    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/"
   }
 ]
