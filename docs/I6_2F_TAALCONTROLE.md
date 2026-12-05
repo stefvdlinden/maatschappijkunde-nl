@@ -92,6 +92,8 @@ Letterlijke bron links, voorstel rechts. De inhoud blijft gelijk; vakbegrippen b
 
 - **I6b ronde 3 (5 december 2026, lokaal):** `multiculturelesamenleving-kerndoel2`, `-kerndoel4` en `criminaliteitenrechtsstaat-kerndoel4` herschreven op basis van [I6B_RONDE3_VOORSTEL.md](I6B_RONDE3_VOORSTEL.md): 44 van 63 voorstellen doorgevoerd (19 overgeslagen, waaronder de 8 onzekere). Een reviewer-agent vond geen blokkerende fouten en acht aanbevelingen die zijn verwerkt (o.a. "De burgemeester heeft de taak om…", "Hun reden is dat…", "Ze voelen dat ze moeten kiezen…", zinsfragment bij overleg burgemeester hersteld). De controlepunten CE38 t/m CE60 wachten op de eigenaar.
 
+- **I6b ronde 4 (5 december 2026, lokaal):** `politiekenbeleid-kerndoel3`, `-kerndoel4` en `multiculturelesamenleving-kerndoel3`: 20 van 21 voorstellen doorgevoerd ([I6B_RONDE4_VOORSTEL.md](I6B_RONDE4_VOORSTEL.md)); reviewer-agent vond geen blokkerende fouten, twee aanbevelingen verwerkt ("Daarom wordt er na de verkiezingen een coalitie gevormd", "zijn erg belangrijk bij beleidsvoorbereiding"). Controlepunten CE61 t/m CE72 wachten op de eigenaar.
+
 ## Voorstel voor vervolg (op akkoord van de eigenaar)
 
 1. **Eerst de inhoudelijke fouten** uit de tabel hierboven corrigeren (kleine, eenduidige ingrepen).
