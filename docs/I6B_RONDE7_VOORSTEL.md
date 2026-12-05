@@ -2,6 +2,8 @@
 
 Datum: 5 december 2026. Status: **Doorgevoerd 5 december 2026 (lokaal): 19 van 21; overgeslagen: AA2 (CE96) en AB2 (CE100), onzeker, bewust niet doorgevoerd.** Niet gecommit.
 
+Alsnog doorgevoerd 5 december 2026 op akkoord van de eigenaar: CE96 (AA2) en CE100 (AB2). Alleen `data/site/pages.json` gewijzigd (zelfde pagina's als de overige voorstellen van deze ronde); niet gecommit.
+
 Pagina's (alle 'aandacht'-pagina's): `/examenstof/mensenwerk-kerndoel2/` (X1 t/m X4), `/examenstof/mensenwerk-kerndoel3/` (Y1 t/m Y3), `/examenstof/mensenwerk-kerndoel5/` (Z1 t/m Z5), `/examenstof/multiculturelemsamenleving-kerndoel-1/` (AA1 t/m AA7) en `/examenstof/multiculturelesamenleving-kerndoel5/` (AB1 en AB2). Let op: de slug van de eerste multiculturele pagina bevat een spelfout ('multiculturelem...samenleving-kerndoel-1', met 'm' en een streepje voor het cijfer); de slug is hier niet gecorrigeerd en de andere vier multiculturele pagina's heten wel 'multiculturelesamenleving-kerndoelN'. Profiel: [Taalprofiel voor AI (2F)](https://docs.neomedia.nl/md/taalprofielen-2f-taalprofiel-voor-ai.md). Beoordeeld op formulering, leesbaarheid, zinsbouw, woordkeuze en verwijswoorden; niet op spelling, grammatica of consistentie. Aanpak en stijl zoals [I6B_RONDE5_VOORSTEL.md](I6B_RONDE5_VOORSTEL.md); methode zie [I6_2F_TAALCONTROLE.md](I6_2F_TAALCONTROLE.md). Controlepunten voor de eigenaar zijn doorgenummerd vanaf CE90 (doorlopend na ronde 6; ronde 6 t/m 8 zijn onderling hernummerd).
 
 Duplicaten (`/ml2-k-6-*/`) zijn niet aangepast. Leerdoelen, kopjes, lijstitems zonder punt, tabellen en `<a>`-links zijn niet herschreven; in geen enkele oud-tekst staat een `<a>`.

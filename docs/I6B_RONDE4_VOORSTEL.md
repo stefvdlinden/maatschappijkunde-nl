@@ -2,6 +2,8 @@
 
 Datum: 5 december 2026. Status: **Doorgevoerd 5 december 2026 (lokaal): 20 van 21; overgeslagen: Q3 (CE65, onzeker: aanname dat 'politici weten niet wat er speelt' een aparte opmerking is).** Niet gecommit.
 
+Alsnog doorgevoerd 5 december 2026 op akkoord van de eigenaar: CE65 (Q3). Alleen `data/site/pages.json` gewijzigd (zelfde pagina's als de overige voorstellen van deze ronde); niet gecommit.
+
 Pagina's: `/examenstof/politiekenbeleid-kerndoel3/` (P1 t/m P8), `/examenstof/politiekenbeleid-kerndoel4/` (Q1 t/m Q8) en `/examenstof/multiculturelesamenleving-kerndoel3/` (R1 t/m R5). Profiel: [Taalprofiel voor AI (2F)](https://docs.neomedia.nl/md/taalprofielen-2f-taalprofiel-voor-ai.md). Beoordeeld op formulering, leesbaarheid, zinsbouw, woordkeuze en verwijswoorden; niet op spelling, grammatica of consistentie. Aanpak en stijl zoals [I6B_RONDE3_VOORSTEL.md](I6B_RONDE3_VOORSTEL.md). Controlepunten voor de eigenaar zijn doorgenummerd vanaf CE61 (ronde 3 eindigde bij CE60).
 
 De vier bronfouten op deze pagina's zijn al hersteld (zie [I6_2F_TAALCONTROLE.md](I6_2F_TAALCONTROLE.md)) en de '•'-lijsten zijn al omgezet in echte lijsten. I6d (dubbele inhoud samenvoegen) is aangehouden: de pagina `/ml2-k-6-3-sociaaleconomische-positie-allochtonen/` bevat dezelfde tekst als multiculturelesamenleving-kerndoel3 en is niet aangepast. Per voorstel staat bij 'Ook elders' of de passage elders voorkomt.

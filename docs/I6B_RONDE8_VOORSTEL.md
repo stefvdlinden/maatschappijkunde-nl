@@ -2,6 +2,8 @@
 
 Datum: 5 december 2026. Status: **Doorgevoerd 5 december 2026 (lokaal): 13 van 15; overgeslagen: N5 (CE105) en O2 (CE106), onzeker, bewust niet doorgevoerd.** Niet gecommit.
 
+Alsnog doorgevoerd 5 december 2026 op akkoord van de eigenaar: CE105 (N5) en CE106 (O2). Alleen `data/site/pages.json` gewijzigd (zelfde pagina's als de overige voorstellen van deze ronde); niet gecommit.
+
 Pagina's: `/examenstof/criminaliteitenrechtsstaat-kerndoel1/` (M1 t/m M4), `/examenstof/criminaliteitenrechtsstaat-kerndoel2/` (N1 t/m N8), `/examenstof/massamedia-kerndoel1/` (O1 t/m O3) en `/examenstof/massamedia-kerndoel2/` (P1 t/m P3). Profiel: [Taalprofiel voor AI (2F)](https://docs.neomedia.nl/md/taalprofielen-2f-taalprofiel-voor-ai.md). Beoordeeld op formulering, leesbaarheid, zinsbouw, woordkeuze en verwijswoorden; niet op spelling, grammatica of consistentie. Aanpak en stijl zoals [I6B_RONDE5_VOORSTEL.md](I6B_RONDE5_VOORSTEL.md) en [I6B_RONDE4_VOORSTEL.md](I6B_RONDE4_VOORSTEL.md); methode zie [I6_2F_TAALCONTROLE.md](I6_2F_TAALCONTROLE.md). Controlepunten voor de eigenaar zijn doorgenummerd vanaf CE101 (doorlopend na ronde 7; ronde 6 t/m 8 zijn onderling hernummerd).
 
 Dit zijn 'aandacht'-pagina's: alleen zinnen die duidelijk te zwaar zijn (lang, veel bijzinnen of dubbele punten, 'wat'/'waardoor' als verwijzing naar een hele zin) zijn opgepakt. Lichte zinnen, leerdoelen, koppen en lijsten zijn niet herschreven. I6d (dubbele inhoud samenvoegen) is aangehouden. `massamedia-kerndoel1` en `-kerndoel2` delen passages met `amv-kerndoel3` (ronde 2 herschreven) en `/begrippen/`; waar de zin al herschreven is op `amv-kerndoel3` volgt het voorstel dezelfde formulering (P3), maar die andere pagina's zijn niet aangepast.

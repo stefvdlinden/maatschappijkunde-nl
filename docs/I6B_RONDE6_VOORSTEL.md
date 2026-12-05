@@ -2,6 +2,8 @@
 
 Datum: 5 december 2026. Status: **Doorgevoerd 5 december 2026 (lokaal): 6 van 7; overgeslagen: X1 (CE85, onzeker, bewust niet doorgevoerd).** Niet gecommit.
 
+Alsnog doorgevoerd 5 december 2026 op akkoord van de eigenaar: CE85 (X1). Alleen `data/site/pages.json` gewijzigd (zelfde pagina's als de overige voorstellen van deze ronde); niet gecommit.
+
 Pagina's: `/examenstof/politiekenbeleid-kerndoel1-1/` (V1), `/examenstof/politiekenbeleid-kerndoel1-3/` (W1 t/m W3), `/examenstof/politiekenbeleid-kerndoel2/` (X1 en X2) en `/examenstof/politiekenbeleid-kerndoel5/` (Y1). Profiel: [Taalprofiel voor AI (2F)](https://docs.neomedia.nl/md/taalprofielen-2f-taalprofiel-voor-ai.md). Beoordeeld op formulering, leesbaarheid, zinsbouw, woordkeuze en verwijswoorden; niet op spelling, grammatica of consistentie. Aanpak en stijl zoals [I6B_RONDE5_VOORSTEL.md](I6B_RONDE5_VOORSTEL.md) en [I6B_RONDE4_VOORSTEL.md](I6B_RONDE4_VOORSTEL.md); methode volgens [I6_2F_TAALCONTROLE.md](I6_2F_TAALCONTROLE.md). Controlepunten voor de eigenaar zijn doorgenummerd vanaf CE83 (doorlopend na CE82; ronde 6 t/m 8 zijn onderling hernummerd).
 
 Dit zijn 'aandacht'-pagina's: alleen zinnen die duidelijk te zwaar zijn zijn opgepakt. De pagina's bestaan voor een groot deel uit lijsten, tabellen en koppen zonder punt; die zijn niet herschreven. De duplicaten (`/ml2-k-*`) zijn niet aangepast; een Python-zoektocht op de eerste zeven woorden van elke oud-tekst vond de passages alleen op de eigen pagina. Leerdoelen, kopjes, cijfers, namen en vakbegrippen zijn niet aangepast; op deze vier pagina's staan in de voorgestelde passages geen `<a>`-links.

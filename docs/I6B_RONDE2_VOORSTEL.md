@@ -2,6 +2,8 @@
 
 Datum: 4 december 2026. Status: **Doorgevoerd 4 december 2026 (lokaal): 58 van 70 voorstellen; overgeslagen: A16 (CE10, lezing 'zij' onzeker), A18 (CE11, 'en/of' en 'daardoor ook' wijzigen de betekenis), A21 (CE13, bron onduidelijk), A24 (CE15, 'onder druk' wordt 'minder goed': betekenisverschil), A28 (CE18, verwijzing naar niet-bestaande 3.1), A38 (CE21, bedoeling bron onzeker), P8 (CE26, bron onduidelijk over 'fractie'), P20 (CE32, regeerakkoord begin/einde kabinetsformatie), P23 (CE33, verwijzing van 'dat' onzeker), P25 (CE34, 'opstappen' als consequentie is aanname), P26 (CE35, 'laatste genoemde rechten' is aanname), P28 (CE36, uitvoerder 'het parlement' is aanname).** P1 is ook doorgevoerd op politiekenbeleid-kerndoel1-1, -1-3, -1-4 en -kerndoel2 (zin was daar identiek). Alleen `data/site/pages.json` is gewijzigd; niet gecommit.
 
+Alsnog doorgevoerd 5 december 2026 op akkoord van de eigenaar: CE10 (A16), CE11 (A18), CE13 (A21), CE15 (A24), CE18 (A28; de verwijzing '(zie 3.1)' blijft staan zoals voorgesteld). Alleen `data/site/pages.json` gewijzigd (zelfde pagina's als de overige voorstellen van deze ronde); niet gecommit.
+
 Pagina's: `/examenstof/amv-kerndoel3/` (A1 t/m A40) en `/examenstof/politiekenbeleid-kerndoel1-2/` (P1 t/m P30). Profiel: [Taalprofiel voor AI (2F)](https://docs.neomedia.nl/md/taalprofielen-2f-taalprofiel-voor-ai.md). Beoordeeld op formulering, leesbaarheid, zinsbouw, woordkeuze en verwijswoorden; niet op spelling, grammatica of consistentie. Waar een voorstel een bron-fout oplost, staat dit onder 'Controle eigenaar' (CE-nummers).
 
 I6d (de dubbele inhoud samenvoegen) is aangehouden en wordt hier niet voorgesteld.
