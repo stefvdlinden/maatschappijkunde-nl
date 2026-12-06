@@ -38,3 +38,8 @@ politiekenbeleid-kerndoel2, -kerndoel5, -kerndoel1-2, -kerndoel1-3; multiculture
 | I7-5 | **Voorbeelden inkorten** (max. 2 per begrip) en /begrippen/ gelijk trekken met de examenstofpagina's | alle pagina's |
 
 Aanbevolen volgorde: I7-1 eerst (feiten), daarna I7-2 t/m I7-5. Syllabusbegrippen, leerdoelen en citaten blijven staan.
+
+
+## Voortgang
+
+- **I7-1 (6 december 2026, lokaal doorgevoerd, niet gecommit):** [I7_RONDE1_VOORSTEL.md](I7_RONDE1_VOORSTEL.md). 31 van 39 voorstellen doorgevoerd in `data/site/pages.json` (10 pagina's: politiekenbeleid-kerndoel1-2, -2 en -5, mensenwerk-kerndoel3 en -6, multiculturelesamenleving-kerndoel2, criminaliteitenrechtsstaat-kerndoel3 en -5, massamedia-kerndoel2 en /begrippen/). Overgeslagen als onzeker (8): A3 (motie, 5 Kamerleden), B1 (D66 en koningschap), F1 (staken: loon en ontslag), H2 (asiel: 6 dagen), I1 (verschillen minder groot), J1 (wildplassen), K1 (nieuwsbrief rechters) en L3 (leeftijd 16 tot 23). Controlepunten CE108 t/m CE128 staan onder 'Controle eigenaar'. Rest van de gemarkeerde passages: I7-2 t/m I7-5.
