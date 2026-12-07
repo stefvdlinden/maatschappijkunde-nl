@@ -250,3 +250,5 @@ Een reviewer-agent controleerde de doorvoering. Verwerkt: (1) dubbele spatie in 
 ## Antwoorden eigenaar (7 december 2026)
 
 CE164 t/m CE174: akkoord. CE172: 'ruim 700' (al doorgevoerd). CE175, CE176 en CE177: akkoord, maar zonder concreet alternatief gekozen. Aanhouden zoals het staat (bronregels en checklist-titels met jaartal, asieltermijnen): niet gewijzigd, omdat de afbeeldingen en bestanden zelf van die jaren zijn. Open als de eigenaar toch een van de alternatieven wil.
+
+CE175/CE176: eigenaar kiest 'laten staan'. CE177: omschreven doorgevoerd (7 december 2026): 'binnen enkele maanden', 'sneller', 'een wachttijd', 'tijdelijk geldig'. CE191, CE192, CE193 en CE194: eigenaar kiest 'laten staan' resp. 'akkoord'.
