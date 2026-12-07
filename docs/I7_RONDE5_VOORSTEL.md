@@ -375,3 +375,7 @@ Aanvullende controlepunten:
 
 - **CE193 (I1, I3):** Socialisatie: voorbeeld 'begroeten' vervangen door 'wat belangrijk is' (waarden). Rol onderwijs: 'regels volgen' vervangen door 'samenwerken'. Controleer of dit de bedoeling raakt.
 - **CE194 (K1, K2):** Symbolische functie: 'etc.' geschrapt. Openlijke actie: 'demonstratie of consumentenstaking' (was blokkade, vastketenen). Controleer of dit de juiste twee voorbeelden zijn.
+
+## Antwoorden eigenaar (7 december 2026)
+
+CE178 t/m CE190: akkoord. CE191 en CE192: akkoord, maar zonder concreet alternatief; de grondrechten (Grondwet) en de EU-voorbeeldlijsten (leerdoel) zijn niet ingekort. CE193 en CE194 zijn nog niet beantwoord.

@@ -246,3 +246,7 @@ De voorgestelde lezingen zijn aannames over de bedoeling. Alles behalve G1 t/m G
 ## Reviewcorrecties (7 december 2026)
 
 Een reviewer-agent controleerde de doorvoering. Verwerkt: (1) dubbele spatie in plainText van multiculturelesamenleving-kerndoel2 verwijderd; (2) 'vooral doordat er robots worden ontwikkeld' is 'onder andere doordat…' (/begrippen/ en mensenwerk-kerndoel6), omdat 'vooral' te sterk oorzakelijk was; (3) kop 'Asielbeleid, grenscontrole en inburgering' (het eerste punt gaat over grenscontrole); (4) overgangsregel 'Een nieuwe verblijfsvergunning… Wie al… had, houdt die' ingekort tot 'Een verblijfsvergunning voor asiel is 3 jaar geldig.'; (5) C3: 'Sindsdien is het aantal geregistreerde misdrijven gedaald en daarna ongeveer gelijk gebleven'; (6) EP: 'ruim 700 zetels' (klopt voor 705, 720 en 751). Aan de eigenaar: CE168 (leerdoel omvang groepen) en CE171 blijven staan.
+
+## Antwoorden eigenaar (7 december 2026)
+
+CE164 t/m CE174: akkoord. CE172: 'ruim 700' (al doorgevoerd). CE175, CE176 en CE177: akkoord, maar zonder concreet alternatief gekozen. Aanhouden zoals het staat (bronregels en checklist-titels met jaartal, asieltermijnen): niet gewijzigd, omdat de afbeeldingen en bestanden zelf van die jaren zijn. Open als de eigenaar toch een van de alternatieven wil.
