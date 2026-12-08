@@ -272,3 +272,7 @@ Leerdoel: Weten op welke manier de lidstaten samenwerken.
 - **CE197 (1.3 Bestuurslagen):** Vier vragen voor drie leerdoelen (vraag 4 over de Eerste Kamer hoort bij het provinciebestuur). Review: stammen vereenvoudigd ('Wie benoemt de burgemeester?'), opties korter (vraag 2 en 4). Controleer of 'De Kroon (de regering)' akkoord is. Antwoordreeks: ACBD.
 - **CE198 (1.4 Koning):** Vier vragen. Review: afleider 'De koning wordt door de Tweede Kamer gekozen' en kortere opties (vraag 1 en 3); stam vraag 4 verwijst naar de lestekst. Controleer of de functie-indeling (ceremonieel, symbolisch, representatief, politiek) klopt met de lestekst. Antwoordreeks: DBAC.
 - **CE199 (2 Europese Unie):** Vijf vragen (was vier): vraag 3 toetst een voorbeeld van invloed, vraag 4 kritiek ('Welke kritiek op de EU komt voor?'), vraag 5 is nieuw (vrij verkeer van goederen). Review: afleiders geloofwaardiger en zonder absolute woorden. Controleer of vraag 2 (Parlement en Raad kunnen het voorstel wijzigen) en vraag 4 akkoord zijn. Antwoordreeks: BADCD.
+
+## Antwoorden eigenaar (8 december 2026)
+
+CE195 t/m CE199: akkoord. Er is niets aangepast; de vragen staan live (commit b1b06fa).
