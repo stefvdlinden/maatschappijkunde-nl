@@ -1,8 +1,10 @@
 # Werklijst
 
-Bijgewerkt: 20 november 2026, op basis van de projectchats en lokale documentatie.
+Bijgewerkt: 8 december 2026. De codetabel verderop is leidend; de negen genummerde regels hieronder zijn historie.
 
-## Geconsolideerde open werklijst
+## Geconsolideerde open werklijst (historie, stand 20 november)
+
+**Alle negen regels zijn afgehandeld of overgenomen in de codetabel:** 1 en 2 → M1/M2 (cookiebanner live gecontroleerd; GA4-melding blijft M2); 3 → O1 (Astro 7.4.14, Node 22.23.4 of nieuwer, commit `d472bcc`); 4 → O3 (opgelost); 5 en 6 → S1 en S6; 7 en 8 → I4; 9 → S3 (`/privacyverklaring/` in de sitemap).
 
 Deze lijst bundelt de nog openstaande punten uit de drie gevonden projectchats. De oorspronkelijke septembercontroles hieronder blijven als historie behouden. De live website, Cloudflare, Analytics en Search Console zijn bij deze inventarisatie niet opnieuw gecontroleerd; historische aantallen zijn dus geen actuele meetresultaten. De volgorde is een voorgestelde prioritering.
 
