@@ -371,7 +371,8 @@ Alles behalve M1 en M2 is doorgevoerd. Triviale inkortingen (B1, D1, G1, H2, I1,
 
 Een reviewer-agent controleerde de doorvoering. Verwerkt: (1) arbeidsomstandigheden ook op /examenstof/mensenwerk-kerndoel3/ ingekort (stond daar nog volledig, het voorstel miste die pagina); (2) 'Voorbeelden:' (meervoud) op massamedia-kerndoel4; (3) 'etc.' weg achter 'Koningsdag en Prinsjesdag'; (4) openlijke actie: 'demonstratie of een consumentenstaking' (blokkade was dezelfde soort als demonstratie); (5) socialisatie: 'wat je wel en niet mag zeggen en wat in jouw omgeving belangrijk is' (waarden-voorbeeld terug, begroeten weg); (6) rol onderwijs: 'op tijd komen en samenwerken'; (7) criminaliteit-kerndoel4: 'minder dichte begroeiing' en 'controleurs in tram en bus of camera's'; (8) /begrippen/: vermogenscriminaliteit 'diefstal of fraude', typo 'to' wordt 'tot'. CE178 en CE182 zijn gecorrigeerd. Niet gewijzigd: B1 (discriminatie), L1 (studie) en L3 (herkomstlanden), bewust of marginaal.
 
-Aanvullende controlepunten:
+
+## Controle eigenaar (aanvulling na review)
 
 - **CE193 (I1, I3):** Socialisatie: voorbeeld 'begroeten' vervangen door 'wat belangrijk is' (waarden). Rol onderwijs: 'regels volgen' vervangen door 'samenwerken'. Controleer of dit de bedoeling raakt.
 - **CE194 (K1, K2):** Symbolische functie: 'etc.' geschrapt. Openlijke actie: 'demonstratie of consumentenstaking' (was blokkade, vastketenen). Controleer of dit de juiste twee voorbeelden zijn.
