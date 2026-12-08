@@ -31,7 +31,6 @@ for (const [path, target] of [
   ['/examenstof/politiekenbeleid-kerndoel1-2/feed/', '/examenstof/politiekenbeleid-kerndoel1-2/'],
   ['/examenstof/criminaliteitenrechtsstaat-kerndoel2/feed/', '/examenstof/criminaliteitenrechtsstaat-kerndoel2/'],
   ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturelemsamenleving-kerndoel-1/'],
-  ['/multiculturelemsamenleving-kerndoel-1/feed/', '/multiculturelemsamenleving-kerndoel-1/'],
   ['/planning/feed/', '/examenstof/']
 ]) {
   const response = await request(`${origin}${path}`);

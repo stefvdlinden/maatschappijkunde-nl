@@ -54,6 +54,11 @@ const buildBreadcrumbs = (currentPage) => {
       label: matchedPage.title
     });
   }
+  // Een kerndoelpagina hoort onder het onderwerpoverzicht (bijvoorbeeld Mens en Werk), dat het kerndoel zelf noemt.
+  if (segments[0] === 'examenstof' && segments.length === 2) {
+    const topic = pages.find((item) => item.url.startsWith('/kerndoelen/') && item.html.includes(`href="${currentPage.url}"`));
+    if (topic) crumbs.push({ href: topic.url, label: topic.title });
+  }
   crumbs.push({ label: currentPage.title });
   return crumbs;
 };

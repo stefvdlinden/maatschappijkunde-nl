@@ -1,5 +1,5 @@
 {
-  "description": "Verwijderde pagina's (HAVO-domeinen Maatschappijleer). Deze URL's geven HTTP 410 (Gone).",
+  "description": "Verwijderde pagina's (HAVO-domeinen Maatschappijleer, overzicht en tag Maatschappijleer en de dubbele ML2/K/6-pagina's). Deze URL's geven HTTP 410 (Gone).",
   "paths": [
     "/examenstof/pluriformesamenleving-kerndoel1/",
     "/examenstof/pluriformesamenleving-kerndoel2/",
@@ -17,6 +17,13 @@
     "/kerndoelen/domein-c-parlementaire-democratie/",
     "/kerndoelen/domein-d-verzorgingsstaat/",
     "/kerndoelen/domien-e-pluriforme-samenleving/",
-    "/kerndoel-tags/havo/"
+    "/kerndoel-tags/havo/",
+    "/kerndoelen/maatschappijleer-vmbo/",
+    "/kerndoel-tags/maatschappijleer/",
+    "/multiculturelemsamenleving-kerndoel-1/",
+    "/ml2-k-6-2-het-overheidsbeleid/",
+    "/ml2-k-6-3-sociaaleconomische-positie-allochtonen/",
+    "/ml2-k-6-4-culturele-differentiatie/",
+    "/ml2-k-6-5-vooroordelen-stereotypen-en-discriminatie/"
   ]
 }

@@ -25,8 +25,7 @@ const checks = [
     ['/begrippen/sociale-mobiliteit/', 'https://schoolwoorden.nl/begrip/sociale-mobiliteit'],
     ['/examenstof/politiekenbeleid-kerndoel1-2/feed/', '/examenstof/politiekenbeleid-kerndoel1-2/'],
     ['/examenstof/criminaliteitenrechtsstaat-kerndoel2/feed/', '/examenstof/criminaliteitenrechtsstaat-kerndoel2/'],
-    ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturelemsamenleving-kerndoel-1/'],
-    ['/multiculturelemsamenleving-kerndoel-1/feed/', '/multiculturelemsamenleving-kerndoel-1/']
+    ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturelemsamenleving-kerndoel-1/']
   ].map(([path, expectedLocation]) => ({ path, expectedLocation, expectedStatus: 301 })),
   {
     path: '/begrippen/tweede-kamer/',
