@@ -29,7 +29,8 @@ const normalizeText = (value = '') => value
   .toLowerCase();
 const descriptionText = normalizeText(description || '');
 const bodyText = normalizeText(page.html || page.plainText || '');
-const showIntro = Boolean(descriptionText) && !bodyText.includes(descriptionText);
+// Op kerndoelpagina's herhaalt de beschrijving alleen het pad (vak | onderwerp | titel); die tonen we niet.
+const showIntro = !isExamPage && Boolean(descriptionText) && !bodyText.includes(descriptionText);
 
 const overviewGroups = [
   { title: 'Overzichten per onderwerp', items: pages.filter((item) => item.type === 'category' && !['/category/featured/', '/category/examenstof/'].includes(item.url)) },
