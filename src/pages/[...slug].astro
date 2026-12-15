@@ -29,8 +29,9 @@ const normalizeText = (value = '') => value
   .toLowerCase();
 const descriptionText = normalizeText(description || '');
 const bodyText = normalizeText(page.html || page.plainText || '');
-// Op kerndoelpagina's herhaalt de beschrijving alleen het pad (vak | onderwerp | titel); die tonen we niet.
-const showIntro = !isExamPage && Boolean(descriptionText) && !bodyText.includes(descriptionText);
+// Op kerndoelpagina's herhaalt de beschrijving alleen het pad (vak | onderwerp | titel); daar tonen we in plaats daarvan het eigen veld 'intro'.
+const introText = isExamPage ? (page.intro || '') : (Boolean(descriptionText) && !bodyText.includes(descriptionText) ? description : '');
+const showIntro = Boolean(introText);
 
 const overviewGroups = [
   { title: 'Overzichten per onderwerp', items: pages.filter((item) => item.type === 'category' && !['/category/featured/', '/category/examenstof/'].includes(item.url)) },
@@ -73,7 +74,7 @@ const breadcrumbs = buildBreadcrumbs(page);
     <article class:list={['content-page', 'article-content', { 'content-page--wide': isWidePage }]}>
       <p class="content-page__type">{page.typeLabel}</p>
       <h1>{page.title}</h1>
-      {showIntro && <p class="content-page__intro">{description}</p>}
+      {showIntro && <p class="content-page__intro">{introText}</p>}
       {bodyHtml && <div class="content-body" set:html={bodyHtml} />}
       {hasTermLinks && <p class="term-note">Onderstreepte begrippen (stippellijn) leggen we uit op <a href="https://schoolwoorden.nl/" rel="noopener" target="_blank">Schoolwoorden.nl</a>.</p>}
       {page.url === '/examenstof/' && (
