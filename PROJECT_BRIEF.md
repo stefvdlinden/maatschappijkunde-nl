@@ -17,6 +17,8 @@ De site was oorspronkelijk van Wessel Peeters en is nu omgezet/beheerd door Stef
 - Niet herschrijven naar vmbo-niveau zonder expliciete keuze.
 - Geen commerciële verwijzingen toevoegen zonder expliciete keuze.
 
+- De site is alleen naslag: tijdloos en algemeen, zonder actuele voorbeelden, personen of organisaties (besluit eigenaar, december 2026).
+
 ## URL-beleid
 - Oude URL's behouden waar mogelijk.
 - Als een URL niet behouden kan worden, moet er een 301-redirect komen.
@@ -28,6 +30,8 @@ De site was oorspronkelijk van Wessel Peeters en is nu omgezet/beheerd door Stef
 - Pagina's niet verwijderen op basis van beperkte data; markeer zulke pagina's eerst als `mogelijk verwijderen / later beoordelen`.
 
 ## Bronnen
+De database-export en het uploads-archief staan niet in Git; `data/site/` is nu de bron (zie README).
+
 - `data/source/maatsk_nkhniy67.sql` - WordPress database-export.
 - `data/source/uploads.zip` - WordPress uploads/media.
 - `data/source/sitemap-data.txt` - bestaande sitemap-URL's.

@@ -4,7 +4,8 @@ Statische Astro-site met bestaande lesstof, gebouwd uit een WordPress-export en 
 
 ## Projectdocumentatie
 
-- [Werklijst](docs/WORKLIST.md): actuele status, controles en open acties.
+- [Werklijst](docs/WORKLIST.md): actuele status en open punten; de geschiedenis staat in [WORKLIST_ARCHIEF](docs/WORKLIST_ARCHIEF.md).
+- [URL-structuur](docs/URL_S7_VOORSTEL.md): de verhuizing van 28 december 2026 met de redirectlijst.
 - [Projectafspraken](PROJECT_BRIEF.md): doelgroep, inhoud, eigenaarschap en URL-beleid.
 - [Search Console](docs/SEARCH_CONSOLE_COVERAGE_ACTIONS.md): beoordeling van de indexeringsmeldingen.
 - [Broninventarisatie](docs/INVENTORY_REPORT.md): historische uitgangssituatie vóór de migratie.
@@ -12,7 +13,7 @@ Statische Astro-site met bestaande lesstof, gebouwd uit een WordPress-export en 
 
 ## Ontwikkelen en controleren
 
-Getest met Node.js 20.20.2, npm 10.8.2 en Python 3.
+Vereist Node.js 22.23.4 of nieuwer (zie `engines` in `package.json`) en Python 3.
 
 ```bash
 npm ci
@@ -42,13 +43,24 @@ De `main`-branch is gekoppeld aan Cloudflare Pages. Een push start een deploymen
 
 ## Bronnen en gegenereerde bestanden
 
-- `data/source/maatsk_nkhniy67.sql` en `data/source/uploads.zip` zijn alleen lokaal beschikbaar en bewust uitgesloten van Git.
-- `scripts/inventory.py` maakt de oorspronkelijke inventarisatie in `data/generated/`; opnieuw uitvoeren is alleen nodig bij gewijzigde brondata.
+- De site-data in `data/site/` is de bron. Teksten en adressen zijn na de import met de hand bewerkt.
+- `scripts/build_static_content.py` slaat de oude WordPress-import daarom over zolang `data/site/pages.json` bestaat. Alleen `--overschrijf-site-data` importeert opnieuw en draait dan al het latere werk terug.
+- De ruwe export (`data/source/maatsk_nkhniy67.sql`, `uploads.zip`) staat niet in Git.
 - `scripts/extract_safe_media.py` extraheert toegestane media naar `public/wp-content/uploads/`.
-- `scripts/build_static_content.py` genereert onder andere `data/site/pages.json`, `redirects.json`, `_redirects` en `_headers`.
-- Zonder SQL/ZIP gebruikt de build de bijgehouden site-data en publieke media. Daarom moeten wijzigingen aan de generator samen met de opnieuw gegenereerde output worden vastgelegd.
 - `src/pages/[...slug].astro` publiceert de contentpagina's; `src/layouts/BaseLayout.astro` verzorgt de gedeelde vormgeving en metadata.
 - `scripts/postbuild-seo.mjs` schrijft de definitieve sitemap, robots.txt, redirects en headers in `dist/`.
+
+## Weer aan de slag na een schone installatie
+
+```bash
+git clone git@github.com:stefvdlinden/maatschappijkunde-nl.git
+```
+
+```bash
+cd maatschappijkunde-nl && npm ci && npm test && npm run build
+```
+
+Meer is niet nodig: de repository bevat alle site-data en media.
 
 ## Redirects
 
@@ -56,14 +68,14 @@ De `main`-branch is gekoppeld aan Cloudflare Pages. Een push start een deploymen
 
 Dit is noodzakelijk omdat Cloudflare `_redirects` niet toepast op requests die door Pages Functions worden afgehandeld. Het bestand `/_redirects` hoort zelf niet publiek bereikbaar te zijn. Zie de [Cloudflare-documentatie](https://developers.cloudflare.com/pages/configuration/redirects/).
 
+De middleware geeft verwijderde pagina's HTTP 410 (`data/site/gone.json`) en houdt de oude leerteksten en checklists met `noindex` uit zoekmachines.
+
 Bestaande Schoolwoorden-redirects blijven behouden. Het compatibiliteitspad `/wp-content/uploads/` bevat statische media en is geen actieve WordPress-installatie.
 
-## Gecontroleerde lokale status — 10 september 2026
+## Stand 28 december 2026
 
-- 106 contentpagina's; daarnaast een echte 404-pagina.
-- 264 migratieredirects, plus gedeelde SEO-regels.
-- 1.295 veilige media-assets en 59 gecontroleerde uploadverwijzingen, niets ontbreekt.
-- 776 interne links, niets ontbreekt.
-- Geen onopgeloste shortcodes, conversiefouten of ongedekte inventaris-URL's.
-- Vier lichte inhoudssignalen: korte maar functionele kerndoeloverzichten met links naar de lesstof; beoordeeld en behouden.
-- De sitemap sluit `/home/` uit omdat dit pad naar `/` redirectt: 105 indexeerbare URL's.
+- 62 contentpagina's; daarnaast `/vakvernieuwing/`, `/privacyverklaring/` en een 404-pagina.
+- 330 redirects en 24 adressen met HTTP 410.
+- Eén overzicht per onderwerp op `/examenstof/<onderwerp>/`.
+- `npm test` en `npm run build` slagen; live smoke-audit 18 controles zonder problemen.
+- Het werk is gepauzeerd. Open staan alleen de controles in de werklijst.

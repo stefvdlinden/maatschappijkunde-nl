@@ -1,6 +1,6 @@
 # Werklijst
 
-Stand 28 december 2026. Alleen open punten; de geschiedenis staat in [WORKLIST_ARCHIEF.md](WORKLIST_ARCHIEF.md). De site is alleen naslag: tijdloos, algemeen, zonder actuele voorbeelden, personen of organisaties.
+Stand 28 december 2026. Werk gepauzeerd. Alleen open punten; de geschiedenis staat in [WORKLIST_ARCHIEF.md](WORKLIST_ARCHIEF.md). De site is alleen naslag: tijdloos, algemeen, zonder actuele voorbeelden, personen of organisaties.
 
 ## Open
 
@@ -26,5 +26,10 @@ Stand 28 december 2026. Alleen open punten; de geschiedenis staat in [WORKLIST_A
 - Z3: de twaalf oude leertekst-PDF's krijgen `X-Robots-Tag: noindex` (`lib/redirect-middleware.js`). Bestaande links blijven werken.
 - B1: deze werklijst opgeschoond.
 - B3: lokale controle-app gestopt.
-- Z5: de twee oude CSE-checklist-PDF's krijgen ook `noindex` (nog niet gepubliceerd).
+- Z5: de twee oude CSE-checklist-PDF's krijgen ook `noindex` (gepubliceerd op 28 december).
 - B4: geplande taken gemaakt voor Z1, Z2 en Z6.
+- B5: status van Z5 bijgewerkt.
+
+## Weer oppakken
+
+Zie 'Weer aan de slag' in de [README](../README.md). De lokale controle-app stond buiten deze repository, in `../maatschappijkunde-review`; alle 206 controlepunten zijn daar beantwoord en de besluiten staan in de voorsteldocumenten in `docs/`.
