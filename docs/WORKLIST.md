@@ -6,8 +6,9 @@ Stand 28 december 2026. Alleen open punten; de geschiedenis staat in [WORKLIST_A
 
 | Nr | Taak | Wanneer |
 |---|---|---|
-| Z1 | Indexering nalezen na de URL-verhuizing (`URL_S7_VOORSTEL.md`). Sitemap ingediend op 28 december; Google had hem toen nog niet opnieuw gelezen. | rond 25 januari 2027 |
-| Z2 | Indexering voor de tweede keer nalezen. | rond 22 februari 2027 |
+| Z1 | Indexering nalezen na de URL-verhuizing (`URL_S7_VOORSTEL.md`). Sitemap ingediend op 28 december; Google had hem toen nog niet opnieuw gelezen. | 25 januari 2027 (geplande taak `mk-indexering-z1`) |
+| Z2 | Indexering voor de tweede keer nalezen. | 22 februari 2027 (geplande taak `mk-indexering-z2`) |
+| Z6 | Controleren of de Criminaliteit-leertekst-PDF (2017) `noindex` meegeeft; op 28 december kwam die nog uit de Cloudflare-cache. | 28 december 2026, 17:00 (geplande taak `mk-pdf-noindex-controle`) |
 
 ## Aangehouden (besluit 28 december 2026)
 
@@ -25,3 +26,5 @@ Stand 28 december 2026. Alleen open punten; de geschiedenis staat in [WORKLIST_A
 - Z3: de twaalf oude leertekst-PDF's krijgen `X-Robots-Tag: noindex` (`lib/redirect-middleware.js`). Bestaande links blijven werken.
 - B1: deze werklijst opgeschoond.
 - B3: lokale controle-app gestopt.
+- Z5: de twee oude CSE-checklist-PDF's krijgen ook `noindex` (nog niet gepubliceerd).
+- B4: geplande taken gemaakt voor Z1, Z2 en Z6.
