@@ -1443,7 +1443,7 @@
     "line": "extra:legacy-examenstof",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel1-1/",
-    "target": "/examenstof/politiekenbeleid-kerndoel1-1/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-1/"
   },
   {
     "line": "extra:legacy-examenstof",
@@ -1455,7 +1455,7 @@
     "line": "extra:legacy-examenstof",
     "status": "301",
     "source": "/ciminaliteitenrechtsstaat-kerndoel1/",
-    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel1/"
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel1/"
   },
   {
     "line": "extra:removed-planning",
@@ -1485,49 +1485,49 @@
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/examenstof/kerndoel-1-2/",
-    "target": "/examenstof/politiekenbeleid-kerndoel1-2/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-2/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel1-2/",
-    "target": "/examenstof/politiekenbeleid-kerndoel1-2/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-2/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel1-3/",
-    "target": "/examenstof/politiekenbeleid-kerndoel1-3/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-3/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel1-4/",
-    "target": "/examenstof/politiekenbeleid-kerndoel1-4/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-4/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel2/",
-    "target": "/examenstof/politiekenbeleid-kerndoel2/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel2/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel3/",
-    "target": "/examenstof/politiekenbeleid-kerndoel3/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel3/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel4/",
-    "target": "/examenstof/politiekenbeleid-kerndoel4/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel4/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/politiekenbeleid-kerndoel5/",
-    "target": "/examenstof/politiekenbeleid-kerndoel5/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel5/"
   },
   {
     "line": "extra:legacy-link",
@@ -1545,31 +1545,31 @@
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/ciminaliteitenrechtsstaat-kerndoel2/",
-    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel2/"
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel2/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/ciminaliteitenrechtsstaat-kerndoel3/",
-    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/"
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel3/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/criminaliteitenrechtsstaat-kerndoel4/",
-    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel4/"
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel4/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/criminaliteitenrechtsstaat-kerndoel5/",
-    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel5/"
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel5/"
   },
   {
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/examenstof/politiekenbeleid-kerndoel-1-2/",
-    "target": "/examenstof/politiekenbeleid-kerndoel1-2/"
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-2/"
   },
   {
     "line": "extra:legacy-link",
@@ -1581,7 +1581,7 @@
     "line": "extra:legacy-link",
     "status": "301",
     "source": "/kerndoel-tags/se/page/2/",
-    "target": "/kerndoel-tags/se/"
+    "target": "/examenstof/"
   },
   {
     "line": "extra:removed-template-pages",
@@ -1611,12 +1611,372 @@
     "line": "extra:slug-fix",
     "status": "301",
     "source": "/examenstof/criminaliteitenrechtsstat-kerndoel3/",
-    "target": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/"
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel3/"
   },
   {
     "line": "extra:begrip",
     "status": "301",
     "source": "/begrippen/framing/",
     "target": "https://schoolwoorden.nl/begrip/framing"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/beeldvormingenstereotypering-kerndoel1/",
+    "target": "/examenstof/beeldvorming-en-stereotypering-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/beeldvormingenstereotypering-kerndoel2/",
+    "target": "/examenstof/beeldvorming-en-stereotypering-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/beeldvormingenstereotypring-kerndoel4/",
+    "target": "/examenstof/beeldvorming-en-stereotypering-kerndoel4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/criminaliteitenrechtsstaat-kerndoel1/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/criminaliteitenrechtsstaat-kerndoel2/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/criminaliteitenrechtsstaat-kerndoel3/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/criminaliteitenrechtsstaat-kerndoel4/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/criminaliteitenrechtsstaat-kerndoel5/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel5/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/cultuurensocialisatie-kerndoel1/",
+    "target": "/examenstof/cultuur-en-socialisatie-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/cultuurensocialisatie-kerndoel2/",
+    "target": "/examenstof/cultuur-en-socialisatie-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/cultuurensocialisatie-kerndoel3/",
+    "target": "/examenstof/cultuur-en-socialisatie-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/machtenzeggenschap-kerndoel1/",
+    "target": "/examenstof/macht-en-zeggenschap-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/machtenzeggenschap-kerndoel2/",
+    "target": "/examenstof/macht-en-zeggenschap-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/machtenzeggenschap-kerndoel3/",
+    "target": "/examenstof/macht-en-zeggenschap-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/machtenzeggenschap-kerndoel4/",
+    "target": "/examenstof/macht-en-zeggenschap-kerndoel4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/mensenwerk-kerndoel1/",
+    "target": "/examenstof/mens-en-werk-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/mensenwerk-kerndoel2/",
+    "target": "/examenstof/mens-en-werk-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/mensenwerk-kerndoel3/",
+    "target": "/examenstof/mens-en-werk-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/mensenwerk-kerndoel4/",
+    "target": "/examenstof/mens-en-werk-kerndoel4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/mensenwerk-kerndoel5/",
+    "target": "/examenstof/mens-en-werk-kerndoel5/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/mensenwerk-kerndoel6/",
+    "target": "/examenstof/mens-en-werk-kerndoel6/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/multiculturelemsamenleving-kerndoel-1/",
+    "target": "/examenstof/multiculturele-samenleving-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/multiculturelesamenleving-kerndoel2/",
+    "target": "/examenstof/multiculturele-samenleving-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/multiculturelesamenleving-kerndoel3/",
+    "target": "/examenstof/multiculturele-samenleving-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/multiculturelesamenleving-kerndoel4/",
+    "target": "/examenstof/multiculturele-samenleving-kerndoel4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/multiculturelesamenleving-kerndoel5/",
+    "target": "/examenstof/multiculturele-samenleving-kerndoel5/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel1-1/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel1-2/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel1-3/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel1-4/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel1-4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel2/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel3/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel4/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel4/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid-kerndoel5/",
+    "target": "/examenstof/politiek-en-beleid-kerndoel5/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/socialeverschillen-kerndoel1/",
+    "target": "/examenstof/sociale-verschillen-kerndoel1/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/socialeverschillen-kerndoel2/",
+    "target": "/examenstof/sociale-verschillen-kerndoel2/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/socialeverschillen-kerndoel3/",
+    "target": "/examenstof/sociale-verschillen-kerndoel3/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/examenstof/politiekenbeleid/",
+    "target": "/examenstof/politiek-en-beleid/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/amv/",
+    "target": "/examenstof/analyse-maatschappelijk-vraagstuk/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/criminaliteitenrechtsstaat/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/examenstof/",
+    "target": "/examenstof/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/massamedia/",
+    "target": "/examenstof/massamedia/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/mens-en-werk/",
+    "target": "/examenstof/mens-en-werk/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/multiculti/",
+    "target": "/examenstof/multiculturele-samenleving/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/category/politiekenbeleid/",
+    "target": "/examenstof/politiek-en-beleid/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/amv/",
+    "target": "/examenstof/analyse-maatschappelijk-vraagstuk/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/beeldvorming-en-stereotypering/",
+    "target": "/examenstof/beeldvorming-en-stereotypering/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/criminaliteit-en-rechtsstaat/",
+    "target": "/examenstof/criminaliteit-en-rechtsstaat/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/cultuur-en-socialisatie/",
+    "target": "/examenstof/cultuur-en-socialisatie/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/macht-en-zeggenschap/",
+    "target": "/examenstof/macht-en-zeggenschap/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/massamedia/",
+    "target": "/examenstof/massamedia/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/mensenwerk/",
+    "target": "/examenstof/mens-en-werk/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/multiculturelesamenleving/",
+    "target": "/examenstof/multiculturele-samenleving/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/politiekenbeleid/",
+    "target": "/examenstof/politiek-en-beleid/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoelen/sociale-verschillen/",
+    "target": "/examenstof/sociale-verschillen/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoel-tags/cse/",
+    "target": "/examenstof/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoel-tags/leerjaar-3/",
+    "target": "/examenstof/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoel-tags/leerjaar-4/",
+    "target": "/examenstof/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoel-tags/se/",
+    "target": "/examenstof/"
+  },
+  {
+    "line": "extra:url-structuur",
+    "status": "301",
+    "source": "/kerndoel-tags/vmbo/",
+    "target": "/examenstof/"
   }
 ]

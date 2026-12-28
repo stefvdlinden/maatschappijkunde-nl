@@ -8,8 +8,8 @@ const auth = process.env.MK_LIVE_AUTH || process.env.MK_DEV_AUTH || '';
 
 const checks = [
   ...[
-    ['/examenstof/politiekenbeleid-kerndoel-1-2/', '/examenstof/politiekenbeleid-kerndoel1-2/'],
-    ['/kerndoel-tags/se/page/2/', '/kerndoel-tags/se/'],
+    ['/examenstof/politiekenbeleid-kerndoel-1-2/', '/examenstof/politiek-en-beleid-kerndoel1-2/'],
+    ['/kerndoel-tags/se/page/2/', '/examenstof/'],
     ['/amv-kerndoel3/', '/examenstof/amv-kerndoel3/'],
     ['/massamedia-kerndoel3/', '/examenstof/massamedia-kerndoel3/'],
     ['/kerndoelen/', '/examenstof/'],
@@ -23,9 +23,9 @@ const checks = [
     ['/leerjaar-3-versneld/', '/examenstof/'],
     ['/begrippen/maatschappelijke-positie', 'https://schoolwoorden.nl/begrip/maatschappelijke-positie'],
     ['/begrippen/sociale-mobiliteit/', 'https://schoolwoorden.nl/begrip/sociale-mobiliteit'],
-    ['/examenstof/politiekenbeleid-kerndoel1-2/feed/', '/examenstof/politiekenbeleid-kerndoel1-2/'],
-    ['/examenstof/criminaliteitenrechtsstaat-kerndoel2/feed/', '/examenstof/criminaliteitenrechtsstaat-kerndoel2/'],
-    ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturelemsamenleving-kerndoel-1/']
+    ['/examenstof/politiekenbeleid-kerndoel1-2/feed/', '/examenstof/politiek-en-beleid-kerndoel1-2/'],
+    ['/examenstof/criminaliteitenrechtsstaat-kerndoel2/feed/', '/examenstof/criminaliteit-en-rechtsstaat-kerndoel2/'],
+    ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturele-samenleving-kerndoel1/']
   ].map(([path, expectedLocation]) => ({ path, expectedLocation, expectedStatus: 301 })),
   {
     path: '/begrippen/tweede-kamer/',
@@ -45,7 +45,7 @@ const checks = [
   {
     path: '/politiekenbeleid-kerndoel1-1/',
     expectedStatus: 301,
-    expectedLocation: '/examenstof/politiekenbeleid-kerndoel1-1/'
+    expectedLocation: '/examenstof/politiek-en-beleid-kerndoel1-1/'
   },
   {
     path: '/amv-kerndoel1/',
@@ -55,7 +55,7 @@ const checks = [
   {
     path: '/ciminaliteitenrechtsstaat-kerndoel1/',
     expectedStatus: 301,
-    expectedLocation: '/examenstof/criminaliteitenrechtsstaat-kerndoel1/'
+    expectedLocation: '/examenstof/criminaliteit-en-rechtsstaat-kerndoel1/'
   }
 ];
 

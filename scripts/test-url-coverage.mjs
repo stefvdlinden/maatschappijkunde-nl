@@ -41,9 +41,10 @@ const pages = readJson('../data/site/pages.json');
 const redirects = readJson('../data/site/redirects.json');
 const urlInventory = readCsv('../data/generated/url-inventory.csv');
 const pageUrls = new Set(pages.map((page) => page.url));
-const redirectSources = new Set(redirects.map((redirect) => redirect.source));
+const redirectSources = new Set([...redirects.map((redirect) => redirect.source), '/home/']);
+const movedPages = redirects.filter((redirect) => redirect.line === 'extra:url-structuur').map((redirect) => redirect.source);
 const gonePaths = new Set(readJson('../data/site/gone.json').paths);
-const removedStaticPages = new Set(['/planning/', '/planning/leerjaar3/', '/planning/leerjaar4/', '/kerndoelen/', '/contact-support/', '/examenstof-2/', '/category/featured/', '/leerjaar-3-versneld/', '/examenstof/criminaliteitenrechtsstat-kerndoel3/']);
+const removedStaticPages = new Set(['/planning/', '/planning/leerjaar3/', '/planning/leerjaar4/', '/kerndoelen/', '/contact-support/', '/examenstof-2/', '/category/featured/', '/leerjaar-3-versneld/', '/examenstof/criminaliteitenrechtsstat-kerndoel3/', '/home/', ...movedPages]);
 
 for (const row of urlInventory) {
   const url = row.url;

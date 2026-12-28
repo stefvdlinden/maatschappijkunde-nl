@@ -9,17 +9,30 @@ const auth = process.env.MK_LIVE_AUTH || process.env.MK_DEV_AUTH || '';
 const pageChecks = [
   '/',
   '/examenstof/',
-  '/kerndoelen/mensenwerk/',
+  '/examenstof/mens-en-werk/',
   '/begrippen/',
   '/downloads/',
   '/examenstof/amv-kerndoel1/',
-  '/examenstof/criminaliteitenrechtsstaat-kerndoel1/',
-  '/category/amv/',
-  '/kerndoel-tags/leerjaar-3/',
+  '/examenstof/criminaliteit-en-rechtsstaat-kerndoel1/',
   '/sitemap-index.xml'
 ];
 
 const redirectChecks = [
+  {
+    path: '/category/amv/',
+    expectedStatus: 301,
+    expectedLocation: '/examenstof/analyse-maatschappelijk-vraagstuk/'
+  },
+  {
+    path: '/kerndoelen/mensenwerk/',
+    expectedStatus: 301,
+    expectedLocation: '/examenstof/mens-en-werk/'
+  },
+  {
+    path: '/kerndoel-tags/leerjaar-3/',
+    expectedStatus: 301,
+    expectedLocation: '/examenstof/'
+  },
   {
     path: '/begrippen/tweede-kamer/',
     expectedStatus: 301,
@@ -43,7 +56,7 @@ const redirectChecks = [
   {
     path: '/politiekenbeleid-kerndoel1-1/',
     expectedStatus: 301,
-    expectedLocation: '/examenstof/politiekenbeleid-kerndoel1-1/'
+    expectedLocation: '/examenstof/politiek-en-beleid-kerndoel1-1/'
   },
   {
     path: '/amv-kerndoel1/',
@@ -53,7 +66,7 @@ const redirectChecks = [
   {
     path: '/ciminaliteitenrechtsstaat-kerndoel1/',
     expectedStatus: 301,
-    expectedLocation: '/examenstof/criminaliteitenrechtsstaat-kerndoel1/'
+    expectedLocation: '/examenstof/criminaliteit-en-rechtsstaat-kerndoel1/'
   }
 ];
 

@@ -1,6 +1,6 @@
 # S7: voorstel nieuwe URL-structuur
 
-Datum: 28 december 2026. Status: **voorstel, niets gewijzigd.** Volgt op `URL_STRUCTUUR_VOORZET.md` en de besluiten van 6 december (optie B, één overzicht per onderwerp, tags weg, schrijfwijze met `-en-`). I6d is al gedaan: de dubbele pagina's op de root geven sinds 8 december 410.
+Datum: 28 december 2026. Status: **akkoord op U1–U5 (28 december) en lokaal doorgevoerd.** Volgt op `URL_STRUCTUUR_VOORZET.md` en de besluiten van 6 december (optie B, één overzicht per onderwerp, tags weg, schrijfwijze met `-en-`). I6d is al gedaan: de dubbele pagina's op de root geven sinds 8 december 410.
 
 ## Kort
 
@@ -39,6 +39,12 @@ De `/category/`-, `/kerndoelen/`- en `/home/`-pagina's bevatten niets dat niet e
 5. `scripts/build_static_content.py`: oude adressen die daar vastliggen, anders draait een nieuwe import de verhuizing terug.
 6. Controles: `test-url-coverage.mjs`, `test-runtime-redirects.mjs`, `audit-live-smoke.mjs` en `audit-live-redirects.mjs`. Geen bestaande test ziet gemiste links of verdwenen breadcrumbs; die controleer ik apart.
 7. Lokaal bouwen en testen, pas pushen op verzoek. Daarna de sitemap opnieuw aanbieden in Search Console en na 4 en 8 weken de indexering nalezen.
+
+## Uitgevoerd (28 december 2026)
+
+- 79 pagina's zijn er 62 geworden; 330 redirects, waarvan 60 nieuw.
+- Afwijking van stap 5: de adressen in `build_static_content.py` zijn niet herschreven. Een SQL-import wordt nu overgeslagen zolang `data/site/pages.json` bestaat (tenzij `--overschrijf-site-data`), omdat die ook alle tekstrondes zou terugdraaien.
+- Op `/examenstof/politiek-en-beleid/`, AMV en Criminaliteit staat de trefwoordenlijst onder het kopje 'Trefwoorden per kerndoel'.
 
 ## Redirectlijst
 

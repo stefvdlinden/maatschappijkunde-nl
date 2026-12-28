@@ -1,61 +1,73 @@
 {
   "total_sitemap_urls": 100,
-  "pages": 78,
-  "redirects": 6,
-  "gone": 16,
+  "pages": 17,
+  "redirects": 60,
+  "gone": 23,
   "missing": 0,
   "by_sitemap": [
     {
       "sitemap": "category-sitemap.xml",
       "total": 2,
-      "pages": 2,
-      "redirects": 0,
+      "pages": 0,
+      "redirects": 2,
       "gone": 0,
       "missing": 0
     },
     {
       "sitemap": "ht_kb_category-sitemap.xml",
       "total": 15,
-      "pages": 11,
-      "redirects": 0,
-      "gone": 4,
+      "pages": 0,
+      "redirects": 10,
+      "gone": 5,
       "missing": 0
     },
     {
       "sitemap": "ht_kb_tag-sitemap.xml",
       "total": 5,
-      "pages": 4,
-      "redirects": 0,
-      "gone": 1,
+      "pages": 0,
+      "redirects": 3,
+      "gone": 2,
       "missing": 0
     },
     {
       "sitemap": "ht_kb-sitemap.xml",
       "total": 55,
-      "pages": 44,
-      "redirects": 0,
+      "pages": 7,
+      "redirects": 37,
       "gone": 11,
       "missing": 0
     },
     {
       "sitemap": "page-sitemap.xml",
       "total": 17,
-      "pages": 11,
-      "redirects": 6,
+      "pages": 9,
+      "redirects": 8,
       "gone": 0,
       "missing": 0
     },
     {
       "sitemap": "post-sitemap.xml",
       "total": 6,
-      "pages": 6,
+      "pages": 1,
       "redirects": 0,
-      "gone": 0,
+      "gone": 5,
       "missing": 0
     }
   ],
   "missing_urls": [],
   "redirected_urls": [
+    {
+      "sitemap": "page-sitemap.xml",
+      "path": "/home/",
+      "target": "/",
+      "status": 301
+    },
+    {
+      "sitemap": "page-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid/",
+      "target": "/examenstof/politiek-en-beleid/",
+      "status": "301"
+    },
     {
       "sitemap": "page-sitemap.xml",
       "path": "/planning/",
@@ -89,6 +101,318 @@
     {
       "sitemap": "page-sitemap.xml",
       "path": "/examenstof-2/",
+      "target": "/examenstof/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/criminaliteitenrechtsstaat-kerndoel4/",
+      "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/criminaliteitenrechtsstaat-kerndoel5/",
+      "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel5/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/mensenwerk-kerndoel1/",
+      "target": "/examenstof/mens-en-werk-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/mensenwerk-kerndoel2/",
+      "target": "/examenstof/mens-en-werk-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/mensenwerk-kerndoel6/",
+      "target": "/examenstof/mens-en-werk-kerndoel6/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/mensenwerk-kerndoel4/",
+      "target": "/examenstof/mens-en-werk-kerndoel4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/mensenwerk-kerndoel5/",
+      "target": "/examenstof/mens-en-werk-kerndoel5/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/criminaliteitenrechtsstat-kerndoel3/",
+      "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel4/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/criminaliteitenrechtsstaat-kerndoel2/",
+      "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel1-3/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel1-3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel1-4/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel1-4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/beeldvormingenstereotypering-kerndoel1/",
+      "target": "/examenstof/beeldvorming-en-stereotypering-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/beeldvormingenstereotypering-kerndoel2/",
+      "target": "/examenstof/beeldvorming-en-stereotypering-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/beeldvormingenstereotypring-kerndoel4/",
+      "target": "/examenstof/beeldvorming-en-stereotypering-kerndoel4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/socialeverschillen-kerndoel2/",
+      "target": "/examenstof/sociale-verschillen-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/socialeverschillen-kerndoel1/",
+      "target": "/examenstof/sociale-verschillen-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/machtenzeggenschap-kerndoel1/",
+      "target": "/examenstof/macht-en-zeggenschap-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/machtenzeggenschap-kerndoel2/",
+      "target": "/examenstof/macht-en-zeggenschap-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/machtenzeggenschap-kerndoel3/",
+      "target": "/examenstof/macht-en-zeggenschap-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/machtenzeggenschap-kerndoel4/",
+      "target": "/examenstof/macht-en-zeggenschap-kerndoel4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/socialeverschillen-kerndoel3/",
+      "target": "/examenstof/sociale-verschillen-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/cultuurensocialisatie-kerndoel3/",
+      "target": "/examenstof/cultuur-en-socialisatie-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/cultuurensocialisatie-kerndoel1/",
+      "target": "/examenstof/cultuur-en-socialisatie-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/cultuurensocialisatie-kerndoel2/",
+      "target": "/examenstof/cultuur-en-socialisatie-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel2/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel3/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel1-2/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel1-2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/criminaliteitenrechtsstaat-kerndoel1/",
+      "target": "/examenstof/criminaliteit-en-rechtsstaat-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/mensenwerk-kerndoel3/",
+      "target": "/examenstof/mens-en-werk-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/multiculturelesamenleving-kerndoel2/",
+      "target": "/examenstof/multiculturele-samenleving-kerndoel2/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/multiculturelesamenleving-kerndoel3/",
+      "target": "/examenstof/multiculturele-samenleving-kerndoel3/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/multiculturelesamenleving-kerndoel4/",
+      "target": "/examenstof/multiculturele-samenleving-kerndoel4/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/multiculturelesamenleving-kerndoel5/",
+      "target": "/examenstof/multiculturele-samenleving-kerndoel5/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel1-1/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel1-1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/politiekenbeleid-kerndoel5/",
+      "target": "/examenstof/politiek-en-beleid-kerndoel5/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb-sitemap.xml",
+      "path": "/examenstof/multiculturelemsamenleving-kerndoel-1/",
+      "target": "/examenstof/multiculturele-samenleving-kerndoel1/",
+      "status": "301"
+    },
+    {
+      "sitemap": "category-sitemap.xml",
+      "path": "/category/examenstof/",
+      "target": "/examenstof/",
+      "status": "301"
+    },
+    {
+      "sitemap": "category-sitemap.xml",
+      "path": "/category/multiculti/",
+      "target": "/examenstof/multiculturele-samenleving/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/cultuur-en-socialisatie/",
+      "target": "/examenstof/cultuur-en-socialisatie/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/multiculturelesamenleving/",
+      "target": "/examenstof/multiculturele-samenleving/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/beeldvorming-en-stereotypering/",
+      "target": "/examenstof/beeldvorming-en-stereotypering/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/mensenwerk/",
+      "target": "/examenstof/mens-en-werk/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/macht-en-zeggenschap/",
+      "target": "/examenstof/macht-en-zeggenschap/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/massamedia/",
+      "target": "/examenstof/massamedia/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/politiekenbeleid/",
+      "target": "/examenstof/politiek-en-beleid/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/sociale-verschillen/",
+      "target": "/examenstof/sociale-verschillen/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/criminaliteit-en-rechtsstaat/",
+      "target": "/examenstof/criminaliteit-en-rechtsstaat/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_category-sitemap.xml",
+      "path": "/kerndoelen/amv/",
+      "target": "/examenstof/analyse-maatschappelijk-vraagstuk/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_tag-sitemap.xml",
+      "path": "/kerndoel-tags/cse/",
+      "target": "/examenstof/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_tag-sitemap.xml",
+      "path": "/kerndoel-tags/se/",
+      "target": "/examenstof/",
+      "status": "301"
+    },
+    {
+      "sitemap": "ht_kb_tag-sitemap.xml",
+      "path": "/kerndoel-tags/vmbo/",
       "target": "/examenstof/",
       "status": "301"
     }

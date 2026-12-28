@@ -867,7 +867,10 @@ def write_redirect_files(redirects):
 def main():
     global LEGACY_MODULES
     SITE.mkdir(parents=True, exist_ok=True)
-    if not SQL.exists():
+    # De site-data is na de import met de hand verder bewerkt (teksten en URL-structuur).
+    # Een nieuwe import zou dat terugdraaien, dus die draait alleen op uitdrukkelijk verzoek.
+    keep_site_data = (SITE / "pages.json").exists() and "--overschrijf-site-data" not in sys.argv
+    if not SQL.exists() or keep_site_data:
         existing_pages = SITE / "pages.json"
         existing_redirects = SITE / "redirects.json"
         if existing_pages.exists() and existing_redirects.exists():
@@ -892,7 +895,7 @@ def main():
                 "pages": len(pages),
                 "redirects": len(redirects),
                 "source": "existing-site-data",
-                "note": "SQL-export ontbreekt; bestaande data/site gebruikt."
+                "note": "Bestaande data/site gebruikt; geen SQL-import."
             }, ensure_ascii=False))
             return
         raise FileNotFoundError(f"SQL-export ontbreekt en {existing_pages} bestaat niet.")

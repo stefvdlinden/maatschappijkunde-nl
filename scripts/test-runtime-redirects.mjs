@@ -28,9 +28,9 @@ for (const [path, target] of [
   ['/sitemap_index.xml', '/sitemap.xml'],
   ['/feed/', '/'],
   ['/comments/feed/', '/'],
-  ['/examenstof/politiekenbeleid-kerndoel1-2/feed/', '/examenstof/politiekenbeleid-kerndoel1-2/'],
-  ['/examenstof/criminaliteitenrechtsstaat-kerndoel2/feed/', '/examenstof/criminaliteitenrechtsstaat-kerndoel2/'],
-  ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturelemsamenleving-kerndoel-1/'],
+  ['/examenstof/politiekenbeleid-kerndoel1-2/feed/', '/examenstof/politiek-en-beleid-kerndoel1-2/'],
+  ['/examenstof/criminaliteitenrechtsstaat-kerndoel2/feed/', '/examenstof/criminaliteit-en-rechtsstaat-kerndoel2/'],
+  ['/examenstof/multiculturelemsamenleving-kerndoel-1/feed/', '/examenstof/multiculturele-samenleving-kerndoel1/'],
   ['/planning/feed/', '/examenstof/']
 ]) {
   const response = await request(`${origin}${path}`);

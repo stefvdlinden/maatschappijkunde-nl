@@ -33,19 +33,11 @@ const bodyText = normalizeText(page.html || page.plainText || '');
 const introText = isExamPage ? (page.intro || '') : (Boolean(descriptionText) && !bodyText.includes(descriptionText) ? description : '');
 const showIntro = Boolean(introText);
 
-const overviewGroups = [
-  { title: 'Overzichten per onderwerp', items: pages.filter((item) => item.type === 'category' && !['/category/featured/', '/category/examenstof/'].includes(item.url)) },
-  { title: 'Overzichten per niveau en examen', items: pages.filter((item) => item.type === 'ht_kb_tag') }
-];
-
 const buildBreadcrumbs = (currentPage) => {
   const crumbs = [{ href: '/', label: 'Home' }];
   if (currentPage.url === '/') return crumbs;
 
   const segments = currentPage.url.replace(/^\/|\/$/g, '').split('/').filter(Boolean);
-  if (['category', 'kerndoel-tags', 'kerndoelen'].includes(segments[0])) {
-    crumbs.push({ href: '/examenstof/', label: 'Examenstof' });
-  }
   let path = '';
   for (const segment of segments.slice(0, -1)) {
     path += `/${segment}`;
@@ -58,7 +50,7 @@ const buildBreadcrumbs = (currentPage) => {
   }
   // Een kerndoelpagina hoort onder het onderwerpoverzicht (bijvoorbeeld Mens en Werk), dat het kerndoel zelf noemt.
   if (segments[0] === 'examenstof' && segments.length === 2) {
-    const topic = pages.find((item) => item.url.startsWith('/kerndoelen/') && item.html.includes(`href="${currentPage.url}"`));
+    const topic = pages.find((item) => item.type === 'ht_kb_category' && item.html.includes(`href="${currentPage.url}"`));
     if (topic) crumbs.push({ href: topic.url, label: topic.title });
   }
   crumbs.push({ label: currentPage.title });
@@ -77,16 +69,6 @@ const breadcrumbs = buildBreadcrumbs(page);
       {showIntro && <p class="content-page__intro">{introText}</p>}
       {bodyHtml && <div class="content-body" set:html={bodyHtml} />}
       {hasTermLinks && <p class="term-note">Onderstreepte begrippen (stippellijn) leggen we uit op <a href="https://schoolwoorden.nl/" rel="noopener" target="_blank">Schoolwoorden.nl</a>.</p>}
-      {page.url === '/examenstof/' && (
-        <nav aria-label="Meer examenstofoverzichten" class="subject-grid">
-          {overviewGroups.map((group) => (
-            <section class="subject-card">
-              <h2>{group.title}</h2>
-              <ul>{group.items.map((item) => <li><a href={item.url}>{item.title}</a></li>)}</ul>
-            </section>
-          ))}
-        </nav>
-      )}
     </article>
   )}
 </BaseLayout>

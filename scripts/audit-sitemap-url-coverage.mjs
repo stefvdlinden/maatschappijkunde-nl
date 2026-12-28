@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { seoRedirects } from '../lib/seo-redirects.js';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 
@@ -56,7 +57,10 @@ const redirects = JSON.parse(readFileSync(join(root, 'data/site/redirects.json')
 
 const gonePaths = new Set(JSON.parse(readFileSync(join(root, 'data/site/gone.json'), 'utf8')).paths);
 const pagesByUrl = new Map(pages.map((page) => [page.url, page]));
-const redirectsBySource = new Map(redirects.map((redirect) => [redirect.source, redirect]));
+const redirectsBySource = new Map([
+  ...seoRedirects.map(([source, target, status]) => [source, { source, target, status }]),
+  ...redirects.map((redirect) => [redirect.source, redirect])
+]);
 
 const rows = sitemapRows.map((row) => {
   const page = pagesByUrl.get(row.path);
