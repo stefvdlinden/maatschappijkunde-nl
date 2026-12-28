@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { createRedirectMiddleware } from '../lib/redirect-middleware.js';
+import { createRedirectMiddleware, noindexFiles } from '../lib/redirect-middleware.js';
 
 const redirects = JSON.parse(readFileSync(new URL('../data/site/redirects.json', import.meta.url)));
 const gone = JSON.parse(readFileSync(new URL('../data/site/gone.json', import.meta.url)));
@@ -56,6 +56,11 @@ assert.equal(await headGone.text(), '', 'HEAD answer has no body');
 
 for (const path of ['/', '/examenstof/', '/unknown-page/', '/_redirects', '/wp-content/uploads/example.pdf']) {
   const response = await request(`${origin}${path}`);
+  assert.equal(await response.text(), 'static asset', path);
+}
+for (const path of noindexFiles) {
+  const response = await request(`${origin}${path}`);
+  assert.equal(response.headers.get('x-robots-tag'), 'noindex', path);
   assert.equal(await response.text(), 'static asset', path);
 }
 const www = await request('http://www.maatschappijkunde.nl/downloads/?source=test');
