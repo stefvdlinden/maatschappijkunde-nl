@@ -414,3 +414,7 @@ Stijl: taalniveau 2F, korte zinnen, "je", tijdloos, geen jaartallen, niets toege
 - **CE204 (Criminaliteit en Rechtsstaat):** Criminaliteit en Rechtsstaat (5 pagina's): kerndoel 1, 2 en 4 zijn ingekort. De typfout "rechtssysteen" in de oude openingsregel van kerndoel 2 verdwijnt met de regel.
 - **CE205 (AMV):** AMV (3 pagina's): kerndoel 1 noemt de kenmerken met "Ook" voor media-aandacht; kerndoel 2 en 3 zijn direct als onderwerp geformuleerd.
 - **CE206 (Beeldvorming):** Beeldvorming (3), Cultuur en Socialisatie (3), Macht en Zeggenschap (4) en Sociale verschillen (3): intro's uit de inhoud; bij 3 pagina's (cultuurensocialisatie-kerndoel2, socialeverschillen-kerndoel1 en -2) is ook de onderwerpregel uit de body gehaald. Controleer of de inhoud goed is samengevat.
+
+## Antwoorden eigenaar (28 december 2026)
+
+CE200 t/m CE206: akkoord. Niets aangepast; de introducties staan live (commit 234b6eb).
